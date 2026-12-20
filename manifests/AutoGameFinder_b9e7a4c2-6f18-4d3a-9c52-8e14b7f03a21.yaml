@@ -2,6 +2,15 @@ AddonId: AutoGameFinder_b9e7a4c2-6f18-4d3a-9c52-8e14b7f03a21
 Type: Generic
 InstallerManifestUrl: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/installer.yaml
 ShortDescription: Automatically discover newly installed local games, filter out technical executables, and add them in one click with default categories.
+Description: |
+  AutoGameFinder automatically scans your local game folders (including nested genre/group subfolders), filters out technical executables (installers, redistributables, crash handlers, anti-cheat), highlights newly installed games first, and lets you add them to Playnite in one click.
+
+  Features:
+  - Fast discovery with newest-first sorting and library deduplication
+  - Smart multi-stage executable scoring (PE metadata, Unreal/Unity/Godot/RPG Maker/Ren'Py patterns, 64-bit preference, custom blacklist/whitelist)
+  - Smooth virtualized 4-column tile UI with inline title editing, executable switcher, default categories, and ignore list
+  - Automatic .exe icon extraction and optional background cover/metadata download
+  - Full UI localization in 14 languages
 Name: AutoGameFinder
 Author: Slava_vas
 SourceUrl: https://github.com/SlavaVas/AutoGameFinder
@@ -9,6 +18,11 @@ IconUrl: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/Resource
 Links:
   GitHub: https://github.com/SlavaVas/AutoGameFinder
   Issues: https://github.com/SlavaVas/AutoGameFinder/issues
+Screenshots:
+  - Thumbnail: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/Resources/Repository/PreviewEN.png
+    Image: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/Resources/Repository/PreviewEN.png
+  - Thumbnail: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/Resources/Repository/SettingsEN.png
+    Image: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/Resources/Repository/SettingsEN.png
 Tags:
   - library
   - utility
