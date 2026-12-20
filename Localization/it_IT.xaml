@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Plugin & Menu -->
+    <sys:String x:Key="LOCAutoGameFinder_PluginName">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SidebarTitle">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddMenu">Aggiunta rapida</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddWindowTitle">AutoGameFinder — Aggiunta rapida</sys:String>
+
+    <!-- Scanner Toolbar -->
+    <sys:String x:Key="LOCAutoGameFinder_ScanNow">Scansiona</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CancelScan">Annulla</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SearchPlaceholder">Cerca per nome o percorso...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortLabel">Ordina:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortNewest">Più recenti prima</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortName">Nome (A–Z)</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortFolder">Cartella / Gruppo</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AllFolders">Tutte le cartelle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ShowAlreadyAdded">Mostra già aggiunti</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_FoundCountFormat">Trovati: {0}</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ScanningStatus">Scansione delle cartelle...</sys:String>
+
+    <!-- Empty & Status States -->
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredTitle">Nessuna cartella di scansione configurata</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredDesc">Apri le impostazioni di AutoGameFinder nei componenti aggiuntivi di Playnite per aggiungere una o più cartelle contenenti i tuoi giochi.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundTitle">Nessun nuovo gioco trovato</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundDesc">Tutti i giochi rilevati sono già nella tua libreria o nascosti. Prova ad aggiornare o modificare i filtri.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenSettings">Apri impostazioni</sys:String>
+
+    <!-- Game Tile -->
+    <sys:String x:Key="LOCAutoGameFinder_ExecutableLabel">Eseguibile:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CategoriesLabel">Categorie:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SelectCategories">Categorie</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesSelected">Nessuna</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesInDb">Nessuna categoria ancora presente in Playnite</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddGame">Aggiungi</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddedBadge">In libreria</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_HideGame">Nascondi</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenFolder">Apri cartella</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateToday">Oggi</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateYesterday">Ieri</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateDaysAgoFormat">{0} g. fa</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddedNotification">"{0}" aggiunto alla libreria.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddError">Impossibile aggiungere il gioco "{0}": {1}</sys:String>
+
+    <!-- Settings Tabs -->
+    <sys:String x:Key="LOCAutoGameFinder_TabScanFolders">Cartelle di scansione</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabImportCategories">Importazione e categorie</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabExeFiltering">Filtro eseguibili</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabIgnoreList">Lista ignorati</sys:String>
+
+    <!-- Settings: Scan Folders -->
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersHeader">Cartelle principali da scansionare</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersDesc">Aggiungi le cartelle contenenti i tuoi giochi. Le sottocartelle di genere/gruppo (es. D:\Games\RPG\GameName) sono supportate automaticamente.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddFolder">Aggiungi cartella...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RemoveFolder">Rimuovi</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_MaxScanDepthLabel">Profondità massima di scansione:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExcludedFoldersLabel">Nomi cartelle escluse (uno per riga):</sys:String>
+
+    <!-- Settings: Import & Categories -->
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesHeader">Categorie predefinite per i giochi aggiunti</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Le categorie selezionate verranno pre-selezionate quando aggiungi giochi tramite AutoGameFinder. I giochi aggiunti da altri plugin di libreria non vengono modificati.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Scarica automaticamente metadati e copertina dopo l'aggiunta</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Estrai icona dal file .exe quando aggiungi un gioco</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Pulisci automaticamente i nomi delle cartelle da tag di versione/repack</sys:String>
+
+    <!-- Settings: Exe Filtering -->
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Pattern personalizzati lista nera (uno per riga, supporta * e ?):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistDesc">I file .exe corrispondenti verranno sempre nascosti dai candidati.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistLabel">Pattern personalizzati lista bianca (uno per riga, supporta * e ?):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistDesc">I file .exe corrispondenti riceveranno una forte priorità.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ResetExeRules">Ripristina regole predefinite</sys:String>
+
+    <!-- Settings: Ignore List -->
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListHeader">Cartelle di giochi nascoste</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListDesc">Le cartelle nascoste con il pulsante "Nascondi" non appariranno nei risultati della scansione.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RestoreFolder">Ripristina</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ClearIgnoreList">Cancella tutto</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListEmpty">Nessuna cartella nascosta.</sys:String>
+
+</ResourceDictionary>

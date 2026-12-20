@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Plugin & Menu -->
+    <sys:String x:Key="LOCAutoGameFinder_PluginName">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SidebarTitle">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddMenu">Hızlı Ekle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddWindowTitle">AutoGameFinder — Hızlı Ekle</sys:String>
+
+    <!-- Scanner Toolbar -->
+    <sys:String x:Key="LOCAutoGameFinder_ScanNow">Tara</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CancelScan">İptal</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SearchPlaceholder">Ad veya yola göre ara...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortLabel">Sırala:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortNewest">Önce en yeniler</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortName">Ad (A–Z)</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortFolder">Klasör / Grup</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AllFolders">Tüm klasörler</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ShowAlreadyAdded">Zaten eklenenleri göster</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_FoundCountFormat">Bulunan: {0}</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ScanningStatus">Klasörler taranıyor...</sys:String>
+
+    <!-- Empty & Status States -->
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredTitle">Tarama klasörü yapılandırılmadı</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredDesc">Oyunlarınızı içeren bir veya daha fazla klasör eklemek için Playnite Eklentileri içinden AutoGameFinder ayarlarını açın.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundTitle">Yeni oyun bulunamadı</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundDesc">Bulunan tüm oyunlar zaten kütüphanenizde veya gizlenmiş. Yenilemeyi veya filtreleri değiştirmeyi deneyin.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenSettings">Ayarları Aç</sys:String>
+
+    <!-- Game Tile -->
+    <sys:String x:Key="LOCAutoGameFinder_ExecutableLabel">Çalıştırılabilir:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CategoriesLabel">Kategoriler:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SelectCategories">Kategoriler</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesSelected">Yok</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesInDb">Playnite içinde henüz kategori yok</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddGame">Ekle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddedBadge">Kütüphanede</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_HideGame">Gizle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenFolder">Klasörü aç</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateToday">Bugün</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateYesterday">Dün</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateDaysAgoFormat">{0} gün önce</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddedNotification">"{0}" kütüphaneye eklendi.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddError">"{0}" oyunu eklenemedi: {1}</sys:String>
+
+    <!-- Settings Tabs -->
+    <sys:String x:Key="LOCAutoGameFinder_TabScanFolders">Tarama Klasörleri</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabImportCategories">İçe Aktarma ve Kategoriler</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabExeFiltering">.exe Filtreleme</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabIgnoreList">Yoksayılanlar</sys:String>
+
+    <!-- Settings: Scan Folders -->
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersHeader">Taranacak kök klasörler</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersDesc">Oyunlarınızın bulunduğu klasörleri ekleyin. İç içe tür/grup klasörleri (ör. D:\Games\RPG\GameName) otomatik olarak desteklenir.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddFolder">Klasör ekle...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RemoveFolder">Kaldır</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_MaxScanDepthLabel">Maksimum tarama derinliği:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExcludedFoldersLabel">Hariç tutulan klasör adları (satır başına bir tane):</sys:String>
+
+    <!-- Settings: Import & Categories -->
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesHeader">Eklenen oyunlar için varsayılan kategoriler</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Seçilen kategoriler AutoGameFinder üzerinden oyun eklerken önceden işaretlenir. Diğer kütüphane eklentileriyle otomatik eklenen oyunlar etkilenmez.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Ekledikten sonra meta verileri ve kapak görselini otomatik indir</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Oyun eklerken .exe dosyasından simge çıkar</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Klasör adlarındaki sürüm/repack etiketlerini otomatik temizle</sys:String>
+
+    <!-- Settings: Exe Filtering -->
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Özel kara liste desenleri (satır başına bir tane, * ve ? destekler):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistDesc">Eşleşen .exe dosyaları adaylardan her zaman gizlenir.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistLabel">Özel beyaz liste desenleri (satır başına bir tane, * ve ? destekler):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistDesc">Eşleşen .exe dosyaları yüksek öncelik alır.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ResetExeRules">Kuralları varsayılana sıfırla</sys:String>
+
+    <!-- Settings: Ignore List -->
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListHeader">Gizlenen oyun klasörleri</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListDesc">"Gizle" düğmesiyle gizlenen klasörler tarama sonuçlarında görünmez.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RestoreFolder">Geri yükle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ClearIgnoreList">Tümünü temizle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListEmpty">Gizli klasör yok.</sys:String>
+
+</ResourceDictionary>

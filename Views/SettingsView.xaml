@@ -1,0 +1,210 @@
+<UserControl x:Class="AutoGameFinder.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="520" d:DesignWidth="680"
+             Foreground="{DynamicResource TextBrush}">
+
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis" />
+    </UserControl.Resources>
+
+    <TabControl Margin="12">
+        <!-- Tab 1: Scan Folders -->
+        <TabItem Header="{DynamicResource LOCAutoGameFinder_TabScanFolders}">
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="12">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_RootFoldersHeader}"
+                               FontSize="15" FontWeight="SemiBold" Margin="0,0,0,4" />
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_RootFoldersDesc}"
+                               TextWrapping="Wrap" Opacity="0.8" Margin="0,0,0,10" />
+
+                    <Border BorderBrush="{DynamicResource NormalBorderBrush}"
+                            BorderThickness="1"
+                            CornerRadius="4"
+                            MinHeight="110"
+                            MaxHeight="200"
+                            Margin="0,0,0,8">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <ItemsControl ItemsSource="{Binding Settings.ScanFolders}" Margin="6">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <DockPanel Margin="0,3">
+                                            <Button DockPanel.Dock="Right"
+                                                    Content="{DynamicResource LOCAutoGameFinder_RemoveFolder}"
+                                                    Command="{Binding DataContext.RemoveFolderCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                    CommandParameter="{Binding}"
+                                                    Padding="8,2"
+                                                    Margin="8,0,0,0" />
+                                            <CheckBox IsChecked="{Binding IsEnabled}"
+                                                      Content="{Binding Path}"
+                                                      VerticalAlignment="Center" />
+                                        </DockPanel>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Border>
+
+                    <Button Content="{DynamicResource LOCAutoGameFinder_AddFolder}"
+                            Command="{Binding AddFolderCommand}"
+                            HorizontalAlignment="Left"
+                            Padding="12,5"
+                            Margin="0,0,0,16" />
+
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,12">
+                        <TextBlock Text="{DynamicResource LOCAutoGameFinder_MaxScanDepthLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,10,0" />
+                        <TextBox Text="{Binding Settings.MaxScanDepth, UpdateSourceTrigger=PropertyChanged}"
+                                 Width="60"
+                                 VerticalContentAlignment="Center" />
+                    </StackPanel>
+
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_ExcludedFoldersLabel}"
+                               Margin="0,0,0,4" />
+                    <TextBox Text="{Binding ExcludedFoldersText, UpdateSourceTrigger=PropertyChanged}"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Auto"
+                             Height="110" />
+                </StackPanel>
+            </ScrollViewer>
+        </TabItem>
+
+        <!-- Tab 2: Import & Categories -->
+        <TabItem Header="{DynamicResource LOCAutoGameFinder_TabImportCategories}">
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="12">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_DefaultCategoriesHeader}"
+                               FontSize="15" FontWeight="SemiBold" Margin="0,0,0,4" />
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_DefaultCategoriesDesc}"
+                               TextWrapping="Wrap" Opacity="0.8" Margin="0,0,0,10" />
+
+                    <Border BorderBrush="{DynamicResource NormalBorderBrush}"
+                            BorderThickness="1"
+                            CornerRadius="4"
+                            MinHeight="120"
+                            MaxHeight="220"
+                            Margin="0,0,0,16">
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <ItemsControl ItemsSource="{Binding AvailableCategories}" Margin="8">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <CheckBox Content="{Binding Name}"
+                                                  IsChecked="{Binding IsSelected}"
+                                                  Margin="0,3" />
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Border>
+
+                    <CheckBox Content="{DynamicResource LOCAutoGameFinder_AutoFetchMetadata}"
+                              IsChecked="{Binding Settings.AutoFetchMetadata}"
+                              Margin="0,4" />
+                    <CheckBox Content="{DynamicResource LOCAutoGameFinder_ExtractExeIcon}"
+                              IsChecked="{Binding Settings.ExtractExeIcon}"
+                              Margin="0,4" />
+                    <CheckBox Content="{DynamicResource LOCAutoGameFinder_AutoCleanGameNames}"
+                              IsChecked="{Binding Settings.AutoCleanGameNames}"
+                              Margin="0,4" />
+                </StackPanel>
+            </ScrollViewer>
+        </TabItem>
+
+        <!-- Tab 3: Executable Filtering -->
+        <TabItem Header="{DynamicResource LOCAutoGameFinder_TabExeFiltering}">
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="12">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_CustomBlacklistLabel}"
+                               FontWeight="SemiBold" Margin="0,0,0,2" />
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_CustomBlacklistDesc}"
+                               TextWrapping="Wrap" Opacity="0.8" FontSize="12" Margin="0,0,0,6" />
+                    <TextBox Text="{Binding CustomBlacklistText, UpdateSourceTrigger=PropertyChanged}"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Auto"
+                             Height="110"
+                             Margin="0,0,0,14" />
+
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_CustomWhitelistLabel}"
+                               FontWeight="SemiBold" Margin="0,0,0,2" />
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_CustomWhitelistDesc}"
+                               TextWrapping="Wrap" Opacity="0.8" FontSize="12" Margin="0,0,0,6" />
+                    <TextBox Text="{Binding CustomWhitelistText, UpdateSourceTrigger=PropertyChanged}"
+                             AcceptsReturn="True"
+                             VerticalScrollBarVisibility="Auto"
+                             Height="110"
+                             Margin="0,0,0,14" />
+
+                    <Button Content="{DynamicResource LOCAutoGameFinder_ResetExeRules}"
+                            Command="{Binding ResetExeRulesCommand}"
+                            HorizontalAlignment="Left"
+                            Padding="12,5" />
+                </StackPanel>
+            </ScrollViewer>
+        </TabItem>
+
+        <!-- Tab 4: Ignore List -->
+        <TabItem Header="{DynamicResource LOCAutoGameFinder_TabIgnoreList}">
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="12">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_IgnoreListHeader}"
+                               FontSize="15" FontWeight="SemiBold" Margin="0,0,0,4" />
+                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_IgnoreListDesc}"
+                               TextWrapping="Wrap" Opacity="0.8" Margin="0,0,0,10" />
+
+                    <Border BorderBrush="{DynamicResource NormalBorderBrush}"
+                            BorderThickness="1"
+                            CornerRadius="4"
+                            MinHeight="180"
+                            MaxHeight="280"
+                            Margin="0,0,0,10">
+                        <Grid>
+                            <TextBlock Text="{DynamicResource LOCAutoGameFinder_IgnoreListEmpty}"
+                                       HorizontalAlignment="Center"
+                                       VerticalAlignment="Center"
+                                       Opacity="0.65">
+                                <TextBlock.Style>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="Visibility" Value="Visible" />
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding HasIgnoredFolders}" Value="True">
+                                                <Setter Property="Visibility" Value="Collapsed" />
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </TextBlock.Style>
+                            </TextBlock>
+
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <ItemsControl ItemsSource="{Binding IgnoredFolders}" Margin="6">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <DockPanel Margin="0,3">
+                                                <Button DockPanel.Dock="Right"
+                                                        Content="{DynamicResource LOCAutoGameFinder_RestoreFolder}"
+                                                        Command="{Binding DataContext.RestoreIgnoredFolderCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                        CommandParameter="{Binding}"
+                                                        Padding="8,2"
+                                                        Margin="8,0,0,0" />
+                                                <TextBlock Text="{Binding}"
+                                                           VerticalAlignment="Center"
+                                                           TextTrimming="CharacterEllipsis" />
+                                            </DockPanel>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </ScrollViewer>
+                        </Grid>
+                    </Border>
+
+                    <Button Content="{DynamicResource LOCAutoGameFinder_ClearIgnoreList}"
+                            Command="{Binding ClearIgnoreListCommand}"
+                            HorizontalAlignment="Left"
+                            Padding="12,5" />
+                </StackPanel>
+            </ScrollViewer>
+        </TabItem>
+    </TabControl>
+</UserControl>

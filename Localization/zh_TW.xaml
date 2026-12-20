@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Plugin & Menu -->
+    <sys:String x:Key="LOCAutoGameFinder_PluginName">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SidebarTitle">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddMenu">快速新增</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddWindowTitle">AutoGameFinder — 快速新增</sys:String>
+
+    <!-- Scanner Toolbar -->
+    <sys:String x:Key="LOCAutoGameFinder_ScanNow">掃描</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CancelScan">取消</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SearchPlaceholder">依名稱或路徑搜尋...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortLabel">排序：</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortNewest">最新優先</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortName">名稱 (A–Z)</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortFolder">資料夾 / 群組</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AllFolders">所有資料夾</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ShowAlreadyAdded">顯示已新增的遊戲</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_FoundCountFormat">已找到：{0}</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ScanningStatus">正在掃描資料夾...</sys:String>
+
+    <!-- Empty & Status States -->
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredTitle">尚未設定掃描資料夾</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredDesc">請在 Playnite 附加元件設定中開啟 AutoGameFinder，並新增一個或多個存放遊戲的資料夾。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundTitle">找不到新遊戲</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundDesc">所有偵測到的遊戲皆已在您的遊戲庫中或已被隱藏。請嘗試重新掃描或調整篩選條件。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenSettings">開啟設定</sys:String>
+
+    <!-- Game Tile -->
+    <sys:String x:Key="LOCAutoGameFinder_ExecutableLabel">執行檔：</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CategoriesLabel">分類：</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SelectCategories">分類</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesSelected">無</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesInDb">Playnite 中尚無分類</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddGame">新增</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddedBadge">已在庫中</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_HideGame">隱藏</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenFolder">開啟資料夾</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateToday">今天</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateYesterday">昨天</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateDaysAgoFormat">{0} 天前</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddedNotification">已將「{0}」新增至遊戲庫。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddError">新增遊戲「{0}」失敗：{1}</sys:String>
+
+    <!-- Settings Tabs -->
+    <sys:String x:Key="LOCAutoGameFinder_TabScanFolders">掃描資料夾</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabImportCategories">匯入與分類</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabExeFiltering">執行檔篩選</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabIgnoreList">忽略清單</sys:String>
+
+    <!-- Settings: Scan Folders -->
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersHeader">要掃描的根資料夾</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersDesc">新增存放遊戲的資料夾。自動支援巢狀類型/群組資料夾（例如 D:\Games\RPG\GameName）。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddFolder">新增資料夾...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RemoveFolder">移除</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_MaxScanDepthLabel">最大掃描深度：</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExcludedFoldersLabel">排除的資料夾名稱（每行一個）：</sys:String>
+
+    <!-- Settings: Import & Categories -->
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesHeader">新增遊戲的預設分類</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">透過 AutoGameFinder 新增遊戲時，所選分類將會自動勾選。其他遊戲庫外掛自動新增的遊戲不受影響。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">新增後自動下載中繼資料與封面</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">新增遊戲時從 .exe 擷取圖示</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">自動清理資料夾名稱中的版本與打包標籤</sys:String>
+
+    <!-- Settings: Exe Filtering -->
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">自訂黑名單規則（每行一個，支援 * 與 ?）：</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistDesc">符合規則的 .exe 檔案將永遠從候選清單中隱藏。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistLabel">自訂白名單規則（每行一個，支援 * 與 ?）：</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistDesc">符合規則的 .exe 檔案將獲得大幅優先權提升。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ResetExeRules">重設為預設規則</sys:String>
+
+    <!-- Settings: Ignore List -->
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListHeader">已隱藏的遊戲資料夾</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListDesc">透過「隱藏」按鈕隱藏的資料夾不會出現在掃描結果中。</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RestoreFolder">還原</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ClearIgnoreList">全部清除</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListEmpty">沒有已隱藏的資料夾。</sys:String>
+
+</ResourceDictionary>

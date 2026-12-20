@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Plugin & Menu -->
+    <sys:String x:Key="LOCAutoGameFinder_PluginName">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SidebarTitle">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddMenu">Швидке додавання</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddWindowTitle">AutoGameFinder — Швидке додавання</sys:String>
+
+    <!-- Scanner Toolbar -->
+    <sys:String x:Key="LOCAutoGameFinder_ScanNow">Сканувати</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CancelScan">Скасувати</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SearchPlaceholder">Пошук за назвою або шляхом...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortLabel">Сортування:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortNewest">Спочатку нові</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortName">За назвою (А–Я)</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortFolder">За папкою / групою</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AllFolders">Усі папки</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ShowAlreadyAdded">Показати вже додані</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_FoundCountFormat">Знайдено: {0}</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ScanningStatus">Сканування папок...</sys:String>
+
+    <!-- Empty & Status States -->
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredTitle">Папки сканування не налаштовано</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredDesc">Відкрийте налаштування AutoGameFinder у розділі доповнень Playnite та додайте одну або кілька папок з іграми.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundTitle">Нових ігор не знайдено</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundDesc">Усі знайдені ігри вже додано до бібліотеки або приховано. Спробуйте оновити список або змінити фільтри.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenSettings">Відкрити налаштування</sys:String>
+
+    <!-- Game Tile -->
+    <sys:String x:Key="LOCAutoGameFinder_ExecutableLabel">Виконуваний файл:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CategoriesLabel">Категорії:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SelectCategories">Категорії</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesSelected">Не обрано</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesInDb">У Playnite поки немає категорій</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddGame">Додати</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddedBadge">У бібліотеці</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_HideGame">Приховати</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenFolder">Відкрити папку</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateToday">Сьогодні</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateYesterday">Вчора</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateDaysAgoFormat">{0} дн. тому</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddedNotification">Гру «{0}» додано до бібліотеки.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddError">Не вдалося додати гру «{0}»: {1}</sys:String>
+
+    <!-- Settings Tabs -->
+    <sys:String x:Key="LOCAutoGameFinder_TabScanFolders">Папки сканування</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabImportCategories">Додавання та категорії</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabExeFiltering">Фільтрація .exe</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabIgnoreList">Ігнор-лист</sys:String>
+
+    <!-- Settings: Scan Folders -->
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersHeader">Кореневі папки для сканування</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersDesc">Додайте папки з вашими іграми. Вкладені папки-групи (наприклад, D:\Games\RPG\GameName) підтримуються автоматично.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddFolder">Додати папку...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RemoveFolder">Видалити</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_MaxScanDepthLabel">Максимальна глибина сканування:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExcludedFoldersLabel">Виключені назви папок (по одній на рядок):</sys:String>
+
+    <!-- Settings: Import & Categories -->
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesHeader">Категорії за замовчуванням для нових ігор</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Обрані категорії будуть автоматично позначені під час додавання ігор через AutoGameFinder. Ігри, додані іншими плагінами бібліотек, не зачіпаються.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Автоматично завантажувати метадані та обкладинку після додавання</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Витягувати іконку з .exe під час додавання гри</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Автоматично очищати назви папок від тегів версій та репаків</sys:String>
+
+    <!-- Settings: Exe Filtering -->
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Власний чорний список шаблонів (по одному на рядок, * та ?):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistDesc">Відповідні .exe-файли завжди приховуватимуться зі списку кандидатів.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistLabel">Власний білий список шаблонів (по одному на рядок, * та ?):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistDesc">Відповідні .exe-файли отримають підвищений пріоритет під час вибору.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ResetExeRules">Скинути правила до стандартних</sys:String>
+
+    <!-- Settings: Ignore List -->
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListHeader">Приховані папки ігор</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListDesc">Папки, приховані кнопкою «Приховати», не відображаються в результатах сканування.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RestoreFolder">Відновити</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ClearIgnoreList">Очистити все</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListEmpty">Прихованих папок немає.</sys:String>
+
+</ResourceDictionary>

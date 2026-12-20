@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Plugin & Menu -->
+    <sys:String x:Key="LOCAutoGameFinder_PluginName">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SidebarTitle">AutoGameFinder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddMenu">Szybkie dodawanie</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_QuickAddWindowTitle">AutoGameFinder — Szybkie dodawanie</sys:String>
+
+    <!-- Scanner Toolbar -->
+    <sys:String x:Key="LOCAutoGameFinder_ScanNow">Skanuj</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CancelScan">Anuluj</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SearchPlaceholder">Szukaj według nazwy lub ścieżki...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortLabel">Sortuj:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortNewest">Najnowsze najpierw</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortName">Nazwa (A–Z)</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SortFolder">Folder / Grupa</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AllFolders">Wszystkie foldery</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ShowAlreadyAdded">Pokaż już dodane</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_FoundCountFormat">Znaleziono: {0}</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ScanningStatus">Skanowanie folderów...</sys:String>
+
+    <!-- Empty & Status States -->
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredTitle">Nie skonfigurowano folderów skanowania</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoFoldersConfiguredDesc">Otwórz ustawienia AutoGameFinder w dodatkach Playnite, aby dodać jeden lub więcej folderów z grami.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundTitle">Nie znaleziono nowych gier</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoGamesFoundDesc">Wszystkie wykryte gry znajdują się już w bibliotece lub zostały ukryte. Spróbuj odświeżyć lub zmienić filtry.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenSettings">Otwórz ustawienia</sys:String>
+
+    <!-- Game Tile -->
+    <sys:String x:Key="LOCAutoGameFinder_ExecutableLabel">Plik wykonywalny:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CategoriesLabel">Kategorie:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_SelectCategories">Kategorie</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesSelected">Brak</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_NoCategoriesInDb">Brak kategorii w Playnite</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddGame">Dodaj</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddedBadge">W bibliotece</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_HideGame">Ukryj</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_OpenFolder">Otwórz folder</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateToday">Dzisiaj</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateYesterday">Wczoraj</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DateDaysAgoFormat">{0} dni temu</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddedNotification">Dodano „{0}” do biblioteki.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_GameAddError">Nie udało się dodać gry „{0}”: {1}</sys:String>
+
+    <!-- Settings Tabs -->
+    <sys:String x:Key="LOCAutoGameFinder_TabScanFolders">Foldery skanowania</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabImportCategories">Import i kategorie</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabExeFiltering">Filtrowanie plików .exe</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_TabIgnoreList">Lista ignorowanych</sys:String>
+
+    <!-- Settings: Scan Folders -->
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersHeader">Główne foldery do skanowania</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RootFoldersDesc">Dodaj foldery zawierające gry. Zagnieżdżone foldery gatunków/grup (np. D:\Games\RPG\GameName) są obsługiwane automatycznie.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AddFolder">Dodaj folder...</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RemoveFolder">Usuń</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_MaxScanDepthLabel">Maksymalna głębokość skanowania:</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExcludedFoldersLabel">Wykluczone nazwy folderów (jedna w wierszu):</sys:String>
+
+    <!-- Settings: Import & Categories -->
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesHeader">Domyślne kategorie dla dodawanych gier</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Wybrane kategorie zostaną wstępnie zaznaczone podczas dodawania gier przez AutoGameFinder. Gry dodawane przez inne wtyczki bibliotek nie są zmieniane.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Automatycznie pobieraj metadane i okładkę po dodaniu</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Wyodrębnij ikonę z pliku .exe przy dodawaniu gry</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Automatycznie czyść nazwy folderów z tagów wersji i repacków</sys:String>
+
+    <!-- Settings: Exe Filtering -->
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Własne wzorce czarnej listy (jeden w wierszu, obsługuje * i ?):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistDesc">Pasujące pliki .exe będą zawsze ukrywane na liście kandydatów.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistLabel">Własne wzorce białej listy (jeden w wierszu, obsługuje * i ?):</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_CustomWhitelistDesc">Pasujące pliki .exe otrzymają wysoki priorytet.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ResetExeRules">Przywróć domyślne reguły</sys:String>
+
+    <!-- Settings: Ignore List -->
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListHeader">Ukryte foldery gier</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListDesc">Foldery ukryte przyciskiem „Ukryj” nie pojawią się w wynikach skanowania.</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_RestoreFolder">Przywróć</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_ClearIgnoreList">Wyczyść wszystko</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_IgnoreListEmpty">Brak ukrytych folderów.</sys:String>
+
+</ResourceDictionary>

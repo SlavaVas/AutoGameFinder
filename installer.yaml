@@ -1,0 +1,20 @@
+AddonId: AutoGameFinder_b9e7a4c2-6f18-4d3a-9c52-8e14b7f03a21
+Packages:
+  - Version: 0.3.4
+    RequiredApiVersion: 6.20.0
+    ReleaseDate: 2026-12-20
+    PackageUrl: https://github.com/SlavaVas/Playnite-AutoGameFinder/releases/download/v0.3.4/AutoGameFinder_0.3.4.pext
+    Changelog:
+      - Added row-based UI virtualization for the 4-column game tile grid to eliminate lag with large game libraries
+      - Switched tile icons, local banners, and category lists to lazy on-demand loading with concurrency throttling and caching
+      - Optimized tile preview rendering (frozen Clip geometry, BitmapCache, frozen brushes/geometries) and added search input debouncing
+  - Version: 0.3.3
+    RequiredApiVersion: 6.20.0
+    ReleaseDate: 2026-12-19
+    PackageUrl: https://github.com/SlavaVas/Playnite-AutoGameFinder/releases/download/v0.3.3/AutoGameFinder_0.3.3.pext
+    Changelog:
+      - Automatic discovery of newly installed local games with nested group folder support and newest-first sorting
+      - Smart multi-stage executable filtering and scoring (PE metadata, engine patterns, custom blacklist/whitelist)
+      - Tile-based Quick Add UI with editable cleaned titles, executable switcher, default categories, and ignore list
+      - Automatic .exe icon extraction and background metadata download
+      - English (en_US) and Russian (ru_RU) localization

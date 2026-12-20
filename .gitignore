@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+dist/
+*.pext
+*.zip
+
+# Visual Studio / Rider / IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Source high-resolution images (excluded from repo & package)
+Resources/HighQuality/
+SPECS.md
+PATCHNOTE.md
+# OS files
+Thumbs.db
+.DS_Store
