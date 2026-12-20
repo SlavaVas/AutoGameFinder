@@ -1,14 +1,14 @@
 AddonId: AutoGameFinder_b9e7a4c2-6f18-4d3a-9c52-8e14b7f03a21
 Type: Generic
-InstallerManifestUrl: https://raw.githubusercontent.com/SlavaVas/Playnite-AutoGameFinder/main/installer.yaml
+InstallerManifestUrl: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/installer.yaml
 ShortDescription: Automatically discover newly installed local games, filter out technical executables, and add them in one click with default categories.
 Name: AutoGameFinder
 Author: Slava_vas
-SourceUrl: https://github.com/SlavaVas/Playnite-AutoGameFinder
-IconUrl: https://raw.githubusercontent.com/SlavaVas/Playnite-AutoGameFinder/main/Resources/icon.png
+SourceUrl: https://github.com/SlavaVas/AutoGameFinder
+IconUrl: https://raw.githubusercontent.com/SlavaVas/AutoGameFinder/main/Resources/icon.png
 Links:
-  GitHub: https://github.com/SlavaVas/Playnite-AutoGameFinder
-  Issues: https://github.com/SlavaVas/Playnite-AutoGameFinder/issues
+  GitHub: https://github.com/SlavaVas/AutoGameFinder
+  Issues: https://github.com/SlavaVas/AutoGameFinder/issues
 Tags:
   - library
   - utility

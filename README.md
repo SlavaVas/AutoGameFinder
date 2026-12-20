@@ -22,7 +22,7 @@
 ## Installation
 
 ### Option 1: Manual installation (`.pext`)
-1. Download the latest `AutoGameFinder_*.pext` file from [Releases](https://github.com/SlavaVas/Playnite-AutoGameFinder/releases).
+1. Download the latest `AutoGameFinder_*.pext` file from [Releases](https://github.com/SlavaVas/AutoGameFinder/releases).
 2. Drag and drop the `.pext` file into the Playnite window (or double-click it) and confirm installation.
 3. Restart Playnite.
 

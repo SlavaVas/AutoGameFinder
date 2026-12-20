@@ -22,7 +22,7 @@
 ## Установка
 
 ### Вариант 1: Ручная установка (`.pext`)
-1. Скачайте последнюю версию `AutoGameFinder_*.pext` со страницы [Releases](https://github.com/SlavaVas/Playnite-AutoGameFinder/releases).
+1. Скачайте последнюю версию `AutoGameFinder_*.pext` со страницы [Releases](https://github.com/SlavaVas/AutoGameFinder/releases).
 2. Перетащите файл `.pext` в окно Playnite (или откройте его двойным кликом) и подтвердите установку.
 3. Перезапустите Playnite.
 
