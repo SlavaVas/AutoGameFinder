@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">透過 AutoGameFinder 新增遊戲時，所選分類將會自動勾選。其他遊戲庫外掛自動新增的遊戲不受影響。</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">新增後自動下載中繼資料與封面</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">新增遊戲時從 .exe 擷取圖示</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">自動清理資料夾名稱中的版本與打包標籤</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">自動清理資料夾名稱中的版本與平台標籤</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">自訂黑名單規則（每行一個，支援 * 與 ?）：</sys:String>

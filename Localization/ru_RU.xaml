@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Выбранные категории будут автоматически отмечены при добавлении игр через AutoGameFinder. Игры, добавляемые сторонними плагинами библиотек, не затрагиваются.</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Автоматически загружать метаданные и обложку после добавления</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Извлекать иконку из .exe при добавлении игры</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Автоматически очищать названия папок от тегов версий и репаков</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Автоматически очищать названия папок от тегов версий и платформ</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Пользовательский чёрный список шаблонов (по одному на строку, * и ?):</sys:String>

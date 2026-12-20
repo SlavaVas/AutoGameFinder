@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">선택한 카테고리는 AutoGameFinder로 게임을 추가할 때 미리 선택됩니다. 다른 라이브러리 플러그인으로 자동 추가되는 게임에는 영향을 주지 않습니다.</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">추가 후 메타데이터 및 표지 이미지 자동 다운로드</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">게임 추가 시 .exe에서 아이콘 추출</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">폴더 이름에서 버전/리팩 태그 자동 정리</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">폴더 이름에서 버전 및 플랫폼 태그 자동 정리</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">사용자 지정 블랙리스트 패턴(줄당 하나, * 및 ? 지원):</sys:String>

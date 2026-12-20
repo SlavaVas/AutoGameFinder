@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Seçilen kategoriler AutoGameFinder üzerinden oyun eklerken önceden işaretlenir. Diğer kütüphane eklentileriyle otomatik eklenen oyunlar etkilenmez.</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Ekledikten sonra meta verileri ve kapak görselini otomatik indir</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Oyun eklerken .exe dosyasından simge çıkar</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Klasör adlarındaki sürüm/repack etiketlerini otomatik temizle</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Klasör adlarındaki sürüm ve platform etiketlerini otomatik temizle</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Özel kara liste desenleri (satır başına bir tane, * ve ? destekler):</sys:String>

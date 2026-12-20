@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Las categorías seleccionadas aparecerán marcadas al añadir juegos mediante AutoGameFinder. Los juegos añadidos por otros complementos de biblioteca no se ven afectados.</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Descargar automáticamente metadatos y carátula tras añadir</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Extraer icono del .exe al añadir un juego</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Limpiar automáticamente etiquetas de versión/repack en nombres de carpeta</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Limpiar automáticamente etiquetas de versión y plataforma en nombres de carpeta</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Patrones personalizados de lista negra (uno por línea, admite * y ?):</sys:String>

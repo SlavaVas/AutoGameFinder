@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">As categorias selecionadas serão pré-marcadas ao adicionar jogos pelo AutoGameFinder. Jogos adicionados por outros plugins de biblioteca não são afetados.</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Baixar metadados e capa automaticamente após adicionar</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Extrair ícone do .exe ao adicionar um jogo</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Limpar automaticamente tags de versão/repack nos nomes das pastas</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Limpar automaticamente tags de versão e plataforma nos nomes das pastas</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Padrões personalizados de lista negra (um por linha, suporta * e ?):</sys:String>

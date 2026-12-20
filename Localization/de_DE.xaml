@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">Ausgewählte Kategorien werden beim Hinzufügen über AutoGameFinder vorausgewählt. Spiele aus anderen Bibliotheks-Plugins bleiben unberührt.</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">Metadaten und Cover nach dem Hinzufügen automatisch herunterladen</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">Symbol aus der .exe beim Hinzufügen extrahieren</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Ordnernamen automatisch von Versions- und Repack-Tags bereinigen</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">Ordnernamen automatisch von Versions- und Plattform-Tags bereinigen</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">Benutzerdefinierte Blacklist-Muster (eines pro Zeile, unterstützt * und ?):</sys:String>

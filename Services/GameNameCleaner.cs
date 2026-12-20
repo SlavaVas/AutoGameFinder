@@ -12,8 +12,8 @@ namespace AutoGameFinder.Services
             @"(?i)(?:^|[\s._-])(?:v(?:er(?:sion)?)?\.?\s*\d+(?:\.\d+)*[a-z]?|build[\s._-]*\d+|rev(?:ision)?[\s._-]*\d+|r\d{3,}|update[\s._-]*\d+|hotfix[\s._-]*\d+|patch[\s._-]*\d+)(?=$|[\s._-])",
             RegexOptions.Compiled);
 
-        private static readonly Regex ReleaseGroupRegex = new Regex(
-            @"(?i)(?:^|[\s._-])(?:repack(?:\s+by\s+\w+)?|fitgirl|dodi|elamigos|codex|rune|tenoke|empress|skidrow|plaza|razor1911|flt|hoodlum|cpy|steampunks|goldberg|gog(?:\s*rip)?|portable|multi\d+|eng|rus|x64|x86|win64|win32|pc|rip|full|cracked|goty\s*edition\s*repack)(?=$|[\s._-])",
+        private static readonly Regex PlatformTagRegex = new Regex(
+            @"(?i)(?:^|[\s._-])(?:gog|portable|multi\d+|eng|rus|x64|x86|win64|win32|pc)(?=$|[\s._-])",
             RegexOptions.Compiled);
 
         private static readonly Regex YearSuffixRegex = new Regex(
@@ -42,7 +42,7 @@ namespace AutoGameFinder.Services
             var original = rawName.Trim();
             var cleaned = original;
 
-            // Remove [FitGirl Repack], (2024), (GOG), etc.
+            // Remove [GOG], (2024), (Win64), etc.
             cleaned = BracketedTagRegex.Replace(cleaned, " ");
 
             // Remove version/build tags before replacing dots so v2.12 stays intact
@@ -52,8 +52,8 @@ namespace AutoGameFinder.Services
             cleaned = SeparatorRegex.Replace(cleaned, " ");
             cleaned = DotSeparatorRegex.Replace(cleaned, " ");
 
-            // Remove release group markers
-            cleaned = ReleaseGroupRegex.Replace(cleaned, " ");
+            // Remove platform/architecture tags
+            cleaned = PlatformTagRegex.Replace(cleaned, " ");
 
             // Trim trailing separators and realistic release year suffix if trailing
             cleaned = cleaned.Trim(' ', '-', '_', '.', '+', '~');

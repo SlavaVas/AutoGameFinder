@@ -63,7 +63,7 @@
     <sys:String x:Key="LOCAutoGameFinder_DefaultCategoriesDesc">通过 AutoGameFinder 添加游戏时，所选分类将自动勾选。其他游戏库插件自动添加的游戏不受影响。</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_AutoFetchMetadata">添加后自动下载元数据和封面</sys:String>
     <sys:String x:Key="LOCAutoGameFinder_ExtractExeIcon">添加游戏时从 .exe 提取图标</sys:String>
-    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">自动清理文件夹名称中的版本号和打包标签</sys:String>
+    <sys:String x:Key="LOCAutoGameFinder_AutoCleanGameNames">自动清理文件夹名称中的版本号和平台标签</sys:String>
 
     <!-- Settings: Exe Filtering -->
     <sys:String x:Key="LOCAutoGameFinder_CustomBlacklistLabel">自定义黑名单规则（每行一个，支持 * 和 ?）：</sys:String>
