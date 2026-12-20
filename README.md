@@ -6,6 +6,8 @@
 
 **AutoGameFinder** is a Generic Plugin for [Playnite](https://playnite.link/) (Desktop 10.67+) that automatically scans your local game folders, filters out technical executables, highlights newly added games first, and lets you add them to your library in one click with default categories, icons, and automatic metadata.
 
+![AutoGameFinder Preview](Resources/Repository/PreviewEN.png)
+
 ## Features
 
 - **Fast Discovery & Newest-First Sorting:** Scans one or more root folders (including nested genre/group folders like `D:\Games\RPG\GameName`) and sorts newly unpacked/installed games to the top.
@@ -18,6 +20,8 @@
 - **Automatic Icons & Metadata:** Extracts the `.exe` icon and optionally downloads cover art and metadata in the background via your installed Playnite metadata plugins.
 - **Library Deduplication & Ignore List:** Already-added games are automatically hidden, and unwanted folders can be hidden in one click (and restored anytime in Settings).
 - **Localization:** Full UI localization in 14 languages: English (`en_US`), Russian (`ru_RU`), Simplified & Traditional Chinese (`zh_CN`, `zh_TW`), Spanish (`es_ES`), Portuguese (`pt_BR`), German (`de_DE`), French (`fr_FR`), Japanese (`ja_JP`), Korean (`ko_KR`), Polish (`pl_PL`), Italian (`it_IT`), Turkish (`tr_TR`), and Ukrainian (`uk_UA`).
+
+![AutoGameFinder Settings](Resources/Repository/SettingsEN.png)
 
 ## Installation
 
