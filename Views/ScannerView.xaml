@@ -662,32 +662,45 @@
                                             </WrapPanel>
 
                                             <!-- Row 3: Action Bar with Accent "+ Add" + Icon Secondary Buttons -->
-                                            <Grid Grid.Row="3" Margin="0,2,0,0">
+                                            <Grid x:Name="ActionBarGrid"
+                                                  Grid.Row="3"
+                                                  Margin="0,2,0,0"
+                                                  Loaded="ActionBar_Loaded"
+                                                  SizeChanged="ActionBar_SizeChanged">
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="Auto" />
+                                                    <RowDefinition Height="Auto" />
+                                                </Grid.RowDefinitions>
                                                 <Grid.ColumnDefinitions>
-                                                    <ColumnDefinition Width="*" />
-                                                    <ColumnDefinition Width="Auto" />
-                                                    <ColumnDefinition Width="Auto" />
+                                                    <ColumnDefinition x:Name="ActionCol0" Width="*" />
+                                                    <ColumnDefinition x:Name="ActionCol1" Width="Auto" />
+                                                    <ColumnDefinition x:Name="ActionCol2" Width="Auto" />
                                                 </Grid.ColumnDefinitions>
 
                                                 <!-- Primary Golden Accent "+ Add" Button -->
-                                                <Button Grid.Column="0"
+                                                <Button x:Name="AddButton"
+                                                        Grid.Column="0"
                                                         Command="{Binding AddGameCommand}"
                                                         Style="{StaticResource AccentAddButtonStyle}"
-                                                        HorizontalAlignment="Stretch">
+                                                        HorizontalAlignment="Stretch"
+                                                        ToolTip="{DynamicResource LOCAutoGameFinder_AddGame}">
                                                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                                                        <Path Data="{StaticResource AddIconGeometry}"
+                                                        <Path x:Name="AddButtonIcon"
+                                                              Data="{StaticResource AddIconGeometry}"
                                                               Fill="#161822"
                                                               Width="14" Height="14"
                                                               Stretch="Uniform"
                                                               Margin="0,0,7,0"
                                                               VerticalAlignment="Center" />
-                                                        <TextBlock Text="{DynamicResource LOCAutoGameFinder_AddGame}"
+                                                        <TextBlock x:Name="AddButtonText"
+                                                                   Text="{DynamicResource LOCAutoGameFinder_AddGame}"
                                                                    VerticalAlignment="Center" />
                                                     </StackPanel>
                                                 </Button>
 
                                                 <!-- Already in Library Badge -->
-                                                <Border Grid.Column="0"
+                                                <Border x:Name="AddedBadge"
+                                                        Grid.Column="0"
                                                         Visibility="{Binding IsAlreadyInLibrary, Converter={StaticResource BoolToVis}}"
                                                         Background="#2234D399"
                                                         BorderBrush="#8834D399"
@@ -696,49 +709,58 @@
                                                         Height="34"
                                                         Padding="10,0"
                                                         VerticalAlignment="Center"
-                                                        HorizontalAlignment="Stretch">
-                                                    <TextBlock Text="{DynamicResource LOCAutoGameFinder_AddedBadge}"
+                                                        HorizontalAlignment="Stretch"
+                                                        IsVisibleChanged="AddedBadge_IsVisibleChanged">
+                                                    <TextBlock x:Name="AddedBadgeText"
+                                                               Text="{DynamicResource LOCAutoGameFinder_AddedBadge}"
                                                                FontSize="12"
                                                                FontWeight="SemiBold"
                                                                Foreground="#6EE7B7"
+                                                               TextTrimming="CharacterEllipsis"
                                                                HorizontalAlignment="Center"
                                                                VerticalAlignment="Center" />
                                                 </Border>
 
                                                 <!-- Secondary "Hide" Button with Eye-Off Icon -->
-                                                <Button Grid.Column="1"
+                                                <Button x:Name="HideButton"
+                                                        Grid.Column="1"
                                                         Command="{Binding HideGameCommand}"
                                                         Style="{StaticResource GlassActionButtonStyle}"
                                                         Margin="8,0,0,0"
                                                         ToolTip="{DynamicResource LOCAutoGameFinder_HideGame}">
                                                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                                                        <Path Data="{StaticResource HideIconGeometry}"
+                                                        <Path x:Name="HideButtonIcon"
+                                                              Data="{StaticResource HideIconGeometry}"
                                                               Fill="{DynamicResource TextBrush}"
                                                               Opacity="0.82"
                                                               Width="14" Height="14"
                                                               Stretch="Uniform"
                                                               Margin="0,0,6,0"
                                                               VerticalAlignment="Center" />
-                                                        <TextBlock Text="{DynamicResource LOCAutoGameFinder_HideGame}"
+                                                        <TextBlock x:Name="HideButtonText"
+                                                                   Text="{DynamicResource LOCAutoGameFinder_HideGame}"
                                                                    VerticalAlignment="Center" />
                                                     </StackPanel>
                                                 </Button>
 
                                                 <!-- Secondary "Open Folder" Button with Folder Icon -->
-                                                <Button Grid.Column="2"
+                                                <Button x:Name="OpenFolderButton"
+                                                        Grid.Column="2"
                                                         Command="{Binding OpenFolderCommand}"
                                                         Style="{StaticResource GlassActionButtonStyle}"
                                                         Margin="8,0,0,0"
                                                         ToolTip="{DynamicResource LOCAutoGameFinder_OpenFolder}">
                                                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                                                        <Path Data="{StaticResource OpenFolderIconGeometry}"
+                                                        <Path x:Name="OpenFolderButtonIcon"
+                                                              Data="{StaticResource OpenFolderIconGeometry}"
                                                               Fill="{DynamicResource TextBrush}"
                                                               Opacity="0.82"
                                                               Width="14" Height="14"
                                                               Stretch="Uniform"
                                                               Margin="0,0,6,0"
                                                               VerticalAlignment="Center" />
-                                                        <TextBlock Text="{DynamicResource LOCAutoGameFinder_OpenFolder}"
+                                                        <TextBlock x:Name="OpenFolderButtonText"
+                                                                   Text="{DynamicResource LOCAutoGameFinder_OpenFolder}"
                                                                    VerticalAlignment="Center" />
                                                     </StackPanel>
                                                 </Button>

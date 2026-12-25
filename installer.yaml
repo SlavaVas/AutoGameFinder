@@ -1,5 +1,11 @@
 AddonId: AutoGameFinder_b9e7a4c2-6f18-4d3a-9c52-8e14b7f03a21
 Packages:
+  - Version: 0.3.6
+    RequiredApiVersion: 6.20.0
+    ReleaseDate: 2026-12-25
+    PackageUrl: https://github.com/SlavaVas/AutoGameFinder/releases/download/v0.3.6/AutoGameFinder_0.3.6.pext
+    Changelog:
+      - Adaptive tile action bar: Hide and Open Folder switch to icon-only buttons first on narrow tiles so Add stays readable, and Add collapses to a + icon on very narrow windows
   - Version: 0.3.5
     RequiredApiVersion: 6.20.0
     ReleaseDate: 2026-12-20
